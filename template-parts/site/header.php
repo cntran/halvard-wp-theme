@@ -13,7 +13,7 @@
 ?>
 <header class="site-header absolute inset-x-0 top-0 z-40 text-white">
 	<div class="container-site">
-		<div class="flex items-center justify-between gap-8 border-b-2 border-copper py-5 xl:py-8">
+		<div class="flex items-center justify-between gap-8 border-b-2 border-coral py-5 xl:py-8">
 			<?php get_template_part( 'template-parts/components/logo', null, array( 'class' => 'text-[clamp(1.5rem,1.2rem+0.8vw,2.2rem)]' ) ); ?>
 
 			<?php if ( has_nav_menu( 'primary' ) ) : ?>

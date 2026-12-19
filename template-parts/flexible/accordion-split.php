@@ -1,7 +1,7 @@
 <?php
 /**
  * Flexible layout: text and accordion. Heading, text, link and photo on the
- * left; stone boxes that expand on the right.
+ * left; mist boxes that expand on the right.
  *
  * @package SDBX_Theme
  *
@@ -43,7 +43,7 @@ $sdbx_id     = sdbx_section_id( $args );
 		<?php if ( $sdbx_items ) : ?>
 			<ul class="space-y-[0.625rem]">
 				<?php foreach ( array_values( $sdbx_items ) as $sdbx_i => $sdbx_item ) : ?>
-					<li class="bg-stone-10 px-[clamp(1.25rem,2.6vw,2.75rem)] py-[clamp(1.25rem,2vw,2.25rem)]">
+					<li class="bg-mist-10 px-[clamp(1.25rem,2.6vw,2.75rem)] py-[clamp(1.25rem,2vw,2.25rem)]">
 						<?php
 						get_template_part(
 							'template-parts/components/accordion',

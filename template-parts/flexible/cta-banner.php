@@ -1,7 +1,7 @@
 <?php
 /**
  * Flexible layout: call to action, banner. Centred heading, text and link
- * on a stone band.
+ * on a mist band.
  *
  * @package SDBX_Theme
  *
@@ -14,7 +14,7 @@ if ( empty( $sdbx_fields['heading'] ) ) {
 	return;
 }
 ?>
-<section id="<?php echo esc_attr( sdbx_section_id( $args ) ); ?>" class="bg-stone-20 py-section text-center">
+<section id="<?php echo esc_attr( sdbx_section_id( $args ) ); ?>" class="bg-mist-20 py-section text-center">
 	<div class="container-site">
 		<h2 class="text-h3 font-bold"><?php echo esc_html( $sdbx_fields['heading'] ); ?></h2>
 		<?php if ( ! empty( $sdbx_fields['text'] ) ) : ?>

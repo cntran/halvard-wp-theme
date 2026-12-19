@@ -38,20 +38,20 @@ module.exports = {
             current: 'currentColor',
             white: '#ffffff',
             black: '#000000',
-            // Text, dark sections, hero panels (deep green).
-            ink: '#14302b',
+            // Text, dark sections, hero panels (deep charcoal violet).
+            ink: '#231f33',
             // Accents on dark backgrounds: current nav item, rules, arrows, bullets.
-            copper: {
-                DEFAULT: '#d98a52',
-                // Copper text on light backgrounds (#d98a52 on white is 2.7:1; this is 5.9:1).
-                dark: '#9c4f1f',
+            coral: {
+                DEFAULT: '#e8576e',
+                // Coral text on light backgrounds (#e8576e on white is 3.5:1, fine for large text and graphics; this is 5.9:1).
+                dark: '#b8304a',
             },
-            // Warm stone neutral and its tints, for light bands and boxes.
-            stone: {
-                DEFAULT: '#a7ac98',
-                50: '#d3d6cb',
-                20: '#ecede6',
-                10: '#f6f6f2',
+            // Cool grey-lilac neutral and its tints, for light bands and boxes.
+            mist: {
+                DEFAULT: '#a9a7b8',
+                50: '#d6d5df',
+                20: '#ecebf1',
+                10: '#f6f6f9',
             },
         },
         fontFamily: {

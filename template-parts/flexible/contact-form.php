@@ -38,7 +38,7 @@ $sdbx_inputs = array(
 				</div>
 			<?php else : ?>
 				<?php if ( 'error' === $sdbx_status['state'] ) : ?>
-					<div class="mb-8 border-l-4 border-copper-dark pl-4" role="alert" tabindex="-1" data-form-status>
+					<div class="mb-8 border-l-4 border-coral-dark pl-4" role="alert" tabindex="-1" data-form-status>
 						<p class="font-bold"><?php echo esc_html( $sdbx_status['message'] ); ?></p>
 					</div>
 				<?php endif; ?>
@@ -81,7 +81,7 @@ $sdbx_inputs = array(
 					<div>
 						<button type="submit" class="link-arrow">
 							<?php esc_html_e( 'Send', 'sdbx-theme' ); ?>
-							<?php sdbx_the_icon( 'arrow-cta', 'link-arrow__icon text-copper-dark' ); ?>
+							<?php sdbx_the_icon( 'arrow-cta', 'link-arrow__icon text-coral-dark' ); ?>
 						</button>
 					</div>
 				</form>

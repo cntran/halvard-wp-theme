@@ -1,7 +1,7 @@
 <?php
 /**
  * Flexible layout: feature list. Optional heading and intro, then rows of
- * title | text separated by copper rules. Ink or white background.
+ * title | text separated by coral rules. Ink or white background.
  *
  * @package SDBX_Theme
  *
@@ -30,9 +30,9 @@ if ( ! $sdbx_items && '' === $sdbx_intro ) {
 			<?php endif; ?>
 
 			<?php if ( $sdbx_items ) : ?>
-				<ul class="<?php echo esc_attr( '' !== $sdbx_heading ? 'mt-[clamp(2.5rem,5vw,5rem)] border-t-2 border-copper' : 'mt-[clamp(2.5rem,5vw,5rem)]' ); ?>">
+				<ul class="<?php echo esc_attr( '' !== $sdbx_heading ? 'mt-[clamp(2.5rem,5vw,5rem)] border-t-2 border-coral' : 'mt-[clamp(2.5rem,5vw,5rem)]' ); ?>">
 					<?php foreach ( $sdbx_items as $sdbx_item ) : ?>
-						<li class="grid gap-4 border-b-2 border-copper py-[clamp(1.75rem,3.5vw,3.5rem)] lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-12">
+						<li class="grid gap-4 border-b-2 border-coral py-[clamp(1.75rem,3.5vw,3.5rem)] lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-12">
 							<?php $sdbx_tag = '' !== $sdbx_heading ? 'h3' : 'h2'; ?>
 							<<?php echo esc_html( $sdbx_tag ); ?> class="text-lead"><?php echo esc_html( $sdbx_item['title'] ); ?></<?php echo esc_html( $sdbx_tag ); ?>>
 							<?php if ( ! empty( $sdbx_item['text'] ) ) : ?>

@@ -28,7 +28,7 @@ $sdbx_people = array_filter( (array) ( $sdbx_fields['people'] ?? array() ), stat
 			<ul class="grid grid-cols-1 gap-[clamp(0.75rem,1.2vw,1.25rem)] min-[480px]:grid-cols-2 lg:col-start-2">
 				<?php foreach ( $sdbx_people as $sdbx_person ) : ?>
 					<?php $sdbx_link = sdbx_normalize_link( $sdbx_person['link'] ?? null ); ?>
-					<li class="group relative grid overflow-hidden border-2 border-copper bg-ink text-white">
+					<li class="group relative grid overflow-hidden border-2 border-coral bg-ink text-white">
 						<?php
 						echo sdbx_acf_image( // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wp_get_attachment_image() output.
 							$sdbx_person['photo'] ?? 0,

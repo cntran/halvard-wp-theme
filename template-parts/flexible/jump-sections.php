@@ -29,7 +29,7 @@ $sdbx_id = sdbx_section_id( $args );
 				<ul class="-mx-gutter flex gap-2 overflow-x-auto px-gutter pb-2 lg:mx-0 lg:block lg:space-y-2 lg:overflow-visible lg:p-0">
 					<?php foreach ( $sdbx_sections as $sdbx_i => $sdbx_section ) : ?>
 						<li class="shrink-0">
-							<a class="block whitespace-nowrap bg-stone-20 px-5 py-3 text-small font-bold hover:bg-stone-50 aria-[current=true]:bg-stone-50 lg:whitespace-normal" href="#<?php echo esc_attr( $sdbx_id . '-' . sanitize_title( $sdbx_section['title'] ) ); ?>">
+							<a class="block whitespace-nowrap bg-mist-20 px-5 py-3 text-small font-bold hover:bg-mist-50 aria-[current=true]:bg-mist-50 lg:whitespace-normal" href="#<?php echo esc_attr( $sdbx_id . '-' . sanitize_title( $sdbx_section['title'] ) ); ?>">
 								<?php echo esc_html( $sdbx_section['title'] ); ?>
 							</a>
 						</li>

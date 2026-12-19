@@ -19,7 +19,7 @@ $sdbx_after   = $args['after'] ?? '';
 <header class="bg-ink pb-section pt-[calc(theme(spacing.section)+7rem)] text-white xl:pt-[calc(theme(spacing.section)+9rem)]">
 	<div class="container-site">
 		<?php if ( $sdbx_eyebrow ) : ?>
-			<p class="mb-4 text-label font-bold text-copper"><?php echo esc_html( $sdbx_eyebrow ); ?></p>
+			<p class="mb-4 text-label font-bold text-coral"><?php echo esc_html( $sdbx_eyebrow ); ?></p>
 		<?php endif; ?>
 		<h1 class="max-w-5xl text-hero"><?php echo esc_html( $sdbx_title ); ?></h1>
 		<?php echo $sdbx_after; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped by the caller. ?>

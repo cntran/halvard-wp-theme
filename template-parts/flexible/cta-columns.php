@@ -17,7 +17,7 @@ if ( ! $sdbx_items ) {
 	return;
 }
 ?>
-<section id="<?php echo esc_attr( sdbx_section_id( $args ) ); ?>" class="bg-stone-20 py-[clamp(4rem,9.9vw,10.7rem)]">
+<section id="<?php echo esc_attr( sdbx_section_id( $args ) ); ?>" class="bg-mist-20 py-[clamp(4rem,9.9vw,10.7rem)]">
 	<div class="container-site">
 		<ul class="mx-auto grid max-w-[73rem] gap-12 md:grid-cols-2 md:gap-8">
 			<?php foreach ( $sdbx_items as $sdbx_item ) : ?>

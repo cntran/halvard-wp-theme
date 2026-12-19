@@ -10,11 +10,11 @@ Defined only in `tailwind.config.js` (no hex values in templates or CSS).
 
 | Token | Hex | Use | Contrast |
 |---|---|---|---|
-| `ink` | #14302b | Text, dark sections, hero panels | White on it 14.1:1 |
-| `copper` | #d98a52 | Rules, arrows, bullets and current nav item on `ink` | 5.2:1 on `ink` |
-| `copper-dark` | #9c4f1f | Copper text on light backgrounds | 5.0–5.9:1 on white and stone tints |
-| `stone` | #a7ac98 | Neutral | — |
-| `stone-50`, `stone-20`, `stone-10` | #d3d6cb, #ecede6, #f6f6f2 | Light bands and boxes | `ink` on them 9.6:1 or more |
+| `ink` | #231f33 | Text, dark sections, hero panels | White on it 16.0:1 |
+| `coral` | #e8576e | Rules, arrows, bullets, logo mark, focus rings, current nav item | 4.6:1 on `ink`, 3.5:1 on white (graphics and large text) |
+| `coral-dark` | #b8304a | Coral text on light backgrounds | 5.0–5.9:1 on white and mist tints |
+| `mist` | #a9a7b8 | Neutral | — |
+| `mist-50`, `mist-20`, `mist-10` | #d6d5df, #ecebf1, #f6f6f9 | Light bands and boxes | `ink` on them 11:1 or more |
 
 ## Type
 

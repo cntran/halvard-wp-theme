@@ -35,18 +35,18 @@ Every layout also has `anchor` (text).
 | Layout | Fields | Notes |
 |---|---|---|
 | `page_hero` | style (large / banner / split), heading (text, `<em>` allowed; empty = page title), link (link), image (image) | h1. Large: home. Banner: photo with title. Split: ink panel + photo |
-| `feature_list` | background (ink / white), heading, intro (textarea), items (repeater: title, text) | Rows with copper rules |
+| `feature_list` | background (ink / white), heading, intro (textarea), items (repeater: title, text) | Rows with coral rules |
 | `link_tiles` | heading, tiles (repeater: title, text, link, image, hover_image) | Hover/focus reveals text + link; always shown on touch |
 | `client_marquee` | heading, text (`<em>` allowed), names (repeater: name), link | Moving list with a pause button; static when motion is reduced |
 | `cta_columns` | items (repeater: heading, link) | Stone band |
 | `cta_banner` | heading, text, link | Stone band, centred |
-| `accordion_split` | heading, text, link, image, items (repeater: title, content wysiwyg) | Bulleted content gets copper square bullets |
+| `accordion_split` | heading, text, link, image, items (repeater: title, content wysiwyg) | Bulleted content gets coral square bullets |
 | `two_column_text` | lead (textarea), text (wysiwyg) | |
 | `people` | heading, text (wysiwyg), people (repeater: name, photo, link) | Ink band; cards overlap its bottom edge |
 | `text_image` | text (textarea), image | Stone-10 box beside a photo |
-| `accordion_list` | items (repeater: title, subtitle, content wysiwyg) | Lines between items; open item gets stone-10 |
+| `accordion_list` | items (repeater: title, subtitle, content wysiwyg) | Lines between items; open item gets mist-10 |
 | `lead_text` | text (textarea) | Centred lead paragraph |
-| `client_groups` | groups (repeater: heading, names textarea, one per line) | Copper-bordered boxes, names in columns |
+| `client_groups` | groups (repeater: heading, names textarea, one per line) | Coral-bordered boxes, names in columns |
 | `jump_sections` | sections (repeater: title, content wysiwyg) | Sticky jump menu (scroll spy) beside stacked sections. Only sections with content are shown; the menu appears once two have content |
 | `contact_form` | heading, text | Fields as designed (Full Name, Subject, Phone Number, Message; all required), one column. Posts to `admin-post.php` (see Integrations) |
 

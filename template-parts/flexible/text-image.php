@@ -1,6 +1,6 @@
 <?php
 /**
- * Flexible layout: text box and image. A stone box with a lead paragraph
+ * Flexible layout: text box and image. A mist box with a lead paragraph
  * beside a photo.
  *
  * @package SDBX_Theme
@@ -16,7 +16,7 @@ if ( empty( $sdbx_fields['text'] ) ) {
 ?>
 <section id="<?php echo esc_attr( sdbx_section_id( $args ) ); ?>" class="pt-section">
 	<div class="container-site grid grid-cols-1 lg:grid-cols-2">
-		<div class="flex items-center bg-stone-10 p-[clamp(1.75rem,5vw,5.5rem)]">
+		<div class="flex items-center bg-mist-10 p-[clamp(1.75rem,5vw,5.5rem)]">
 			<p class="text-lead"><?php echo sdbx_inline( $sdbx_fields['text'] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- sdbx_inline(). ?></p>
 		</div>
 		<?php if ( ! empty( $sdbx_fields['image'] ) ) : ?>

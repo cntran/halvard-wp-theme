@@ -480,7 +480,7 @@
                                     "label": "Content",
                                     "name": "content",
                                     "type": "wysiwyg",
-                                    "instructions": "Use a bulleted list for copper square bullets. Items without content show as a plain title.",
+                                    "instructions": "Use a bulleted list for coral square bullets. Items without content show as a plain title.",
                                     "required": 0,
                                     "tabs": "all",
                                     "toolbar": "basic",

@@ -44,7 +44,7 @@
     }
 
     :focus-visible {
-        @apply outline outline-2 outline-offset-4 outline-copper;
+        @apply outline outline-2 outline-offset-4 outline-coral;
     }
 
     /* Anchored sections clear the overlay header's height when jumped to. */
@@ -74,21 +74,21 @@
         max-width: calc(theme('maxWidth.site') + 2 * theme('spacing.gutter'));
     }
 
-    /* Bold label followed by the copper arrow ("Inquire Now →"). */
+    /* Bold label followed by the coral arrow ("Inquire Now →"). */
     .link-arrow {
         @apply inline-flex min-h-6 items-center gap-4 text-label font-bold underline-offset-[6px] hover:underline focus-visible:underline;
     }
     .link-arrow__icon {
-        @apply h-[0.9em] w-auto shrink-0 text-copper transition-transform;
+        @apply h-[0.9em] w-auto shrink-0 text-coral transition-transform;
     }
     .link-arrow:hover .link-arrow__icon,
     .link-arrow:focus-visible .link-arrow__icon {
         @apply translate-x-1;
     }
 
-    /* 2px copper rule used between rows. */
+    /* 2px coral rule used between rows. */
     .rule {
-        @apply border-t-2 border-copper;
+        @apply border-t-2 border-coral;
     }
 
     /* Rich text from the editor or ACF WYSIWYG fields */
@@ -116,15 +116,15 @@
     .wysiwyg ul > li {
         @apply relative pl-[1.75em];
     }
-    /* Copper square bullets (Figma: 12px squares). */
+    /* Coral square bullets (Figma: 12px squares). */
     .wysiwyg ul > li::before {
-        @apply absolute left-0 top-[0.55em] block h-[0.5em] w-[0.5em] bg-copper content-[''];
+        @apply absolute left-0 top-[0.55em] block h-[0.5em] w-[0.5em] bg-coral content-[''];
     }
     .wysiwyg ol {
         @apply list-decimal pl-6;
     }
     .wysiwyg blockquote {
-        @apply border-l-2 border-copper pl-6;
+        @apply border-l-2 border-coral pl-6;
     }
     .wysiwyg img {
         @apply h-auto max-w-full;
@@ -168,12 +168,12 @@
         @apply container-site flex flex-col xl:mx-0 xl:w-auto xl:max-w-none xl:flex-row xl:gap-[min(3.5625rem,2.6vw)] xl:p-0;
     }
     .site-nav__menu a {
-        @apply block py-3 text-label font-bold hover:text-copper xl:whitespace-nowrap xl:py-1 xl:text-[min(1.5rem,1.3vw)];
+        @apply block py-3 text-label font-bold hover:text-coral xl:whitespace-nowrap xl:py-1 xl:text-[min(1.5rem,1.3vw)];
     }
     .site-nav__menu .current-menu-item > a,
     .site-nav__menu .current-menu-ancestor > a,
     .site-nav__menu .current_page_item > a {
-        @apply text-copper;
+        @apply text-coral;
     }
     .site-nav__menu > .menu-item-has-children {
         @apply relative flex flex-wrap items-center justify-between xl:gap-1;
@@ -201,7 +201,7 @@
     }
     .footer-menu .current-menu-item > a,
     .footer-menu .current_page_item > a {
-        @apply text-copper-dark;
+        @apply text-coral-dark;
     }
 
     /* Accordion (js/modules/accordion.js). Panels stay in the HTML and use
@@ -231,7 +231,7 @@
         @apply block text-small;
     }
     .field__input {
-        @apply mt-1 block w-full border-0 border-b-2 border-ink bg-transparent px-0 py-2 text-body text-ink focus:border-ink focus:outline-none focus:ring-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper;
+        @apply mt-1 block w-full border-0 border-b-2 border-ink bg-transparent px-0 py-2 text-body text-ink focus:border-ink focus:outline-none focus:ring-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-coral;
     }
     .field__error {
         @apply mt-1 text-small font-bold;

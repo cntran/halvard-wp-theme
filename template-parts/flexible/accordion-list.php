@@ -20,7 +20,7 @@ $sdbx_id = sdbx_section_id( $args );
 	<div class="container-site">
 		<ul>
 			<?php foreach ( array_values( $sdbx_items ) as $sdbx_i => $sdbx_item ) : ?>
-				<li class="border-b-2 border-copper px-[clamp(1rem,2vw,2rem)] py-[clamp(1.5rem,2.6vw,2.75rem)] has-[[aria-expanded=true]]:bg-stone-10">
+				<li class="border-b-2 border-coral px-[clamp(1rem,2vw,2rem)] py-[clamp(1.5rem,2.6vw,2.75rem)] has-[[aria-expanded=true]]:bg-mist-10">
 					<?php
 					get_template_part(
 						'template-parts/components/accordion',

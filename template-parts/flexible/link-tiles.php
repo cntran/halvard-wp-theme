@@ -32,7 +32,7 @@ $sdbx_reveal = 'md:opacity-0 md:transition-opacity md:group-hover:opacity-100 md
 <section id="<?php echo esc_attr( sdbx_section_id( $args ) ); ?>" class="bg-white">
 	<?php if ( '' !== $sdbx_heading ) : ?>
 		<div class="bg-ink pb-[clamp(2.5rem,4vw,4.25rem)] pt-[clamp(1rem,2vw,2rem)]">
-			<h2 class="container-site text-center text-h3 font-bold text-copper"><?php echo esc_html( $sdbx_heading ); ?></h2>
+			<h2 class="container-site text-center text-h3 font-bold text-coral"><?php echo esc_html( $sdbx_heading ); ?></h2>
 		</div>
 	<?php endif; ?>
 
