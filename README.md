@@ -4,6 +4,8 @@ A portfolio demo: a custom WordPress theme for **Halvard Advisory**, a fictional
 independent financial advisory firm. The company, people, clients and copy are
 invented; the photos are CC0 and the portraits are generated placeholders.
 
+**Live demo:** [https://cntran.github.io/halvard-wp-theme/](https://cntran.github.io/halvard-wp-theme/)
+
 ![Halvard homepage on desktop](docs/screenshots/home-desktop.jpg)
 
 <img src="docs/screenshots/home-mobile.jpg" alt="Halvard homepage on a phone" width="300">
