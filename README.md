@@ -52,6 +52,18 @@ ACF Pro, Node 20+.
 `npm run dev` rebuilds on change. `npm test` and `composer check` run the checks.
 See [`docs/`](docs/README.md) for architecture, fields and conventions.
 
+## Static demo
+
+A static HTML copy of the seeded site is published with GitHub Pages at
+**[https://cntran.github.io/halvard-wp-theme/](https://cntran.github.io/halvard-wp-theme/)** (from the `gh-pages` branch). Forms there are demos and
+don't send anything. To rebuild it:
+
+```sh
+node tools/static-export.mjs http://halvard.local https://cntran.github.io/halvard-wp-theme/
+```
+
+That writes `.build/static/`, which is what goes on the `gh-pages` branch.
+
 ## Credits
 
 - Photos: [WordPress Photo Directory](https://wordpress.org/photos/) (CC0), listed
