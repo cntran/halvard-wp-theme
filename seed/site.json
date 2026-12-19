@@ -1,0 +1,680 @@
+{
+    "options": {
+        "blogname": "Halvard Advisory",
+        "blogdescription": "Independent financial advisory and expert consulting",
+        "permalink_structure": "/%postname%/",
+        "show_on_front": "page",
+        "page_on_front": "@page:home"
+    },
+    "media": [
+        {
+            "slug": "columns",
+            "file": "media/columns.jpg",
+            "alt": "Stone columns and a carved pediment at the entrance of a classical building"
+        },
+        {
+            "slug": "bridge-cables",
+            "file": "media/bridge-cables.jpg",
+            "alt": "Looking up at the stone tower and steel cables of a suspension bridge"
+        },
+        {
+            "slug": "city-street",
+            "file": "media/city-street.jpg",
+            "alt": "A quiet cobbled street between historic buildings"
+        },
+        {
+            "slug": "grand-facade",
+            "file": "media/grand-facade.jpg",
+            "alt": "The ornate facade of a large civic building under a blue sky"
+        },
+        {
+            "slug": "open-office",
+            "file": "media/open-office.jpg",
+            "alt": "An open-plan office with rows of desks and large windows"
+        },
+        {
+            "slug": "portrait-a",
+            "file": "media/portrait-a.jpg",
+            "alt": "Placeholder portrait for Alex Morgan"
+        },
+        {
+            "slug": "portrait-b",
+            "file": "media/portrait-b.jpg",
+            "alt": "Placeholder portrait for Jordan Ellis"
+        },
+        {
+            "slug": "desk",
+            "file": "media/desk.jpg",
+            "alt": "A cup of tea beside a laptop on a work desk"
+        },
+        {
+            "slug": "skyline-dusk",
+            "file": "media/skyline-dusk.jpg",
+            "alt": "A city skyline of tall towers at dusk"
+        },
+        {
+            "slug": "glass-office",
+            "file": "media/glass-office.jpg",
+            "alt": "Glass-walled meeting rooms along an office corridor"
+        },
+        {
+            "slug": "skyline-wide",
+            "file": "media/skyline-wide.jpg",
+            "alt": "A wide view across a dense city skyline in the evening"
+        }
+    ],
+    "pages": [
+        {
+            "title": "Home",
+            "template": "page-templates/flexible.php",
+            "menu_order": 0
+        },
+        {
+            "title": "Services",
+            "template": "page-templates/flexible.php",
+            "menu_order": 1,
+            "slug": "services"
+        },
+        {
+            "title": "Our Team",
+            "template": "page-templates/flexible.php",
+            "menu_order": 2,
+            "slug": "our-team"
+        },
+        {
+            "title": "Case Studies",
+            "template": "page-templates/flexible.php",
+            "menu_order": 3,
+            "slug": "case-studies"
+        },
+        {
+            "title": "Clients",
+            "template": "page-templates/flexible.php",
+            "menu_order": 4
+        },
+        {
+            "title": "Careers",
+            "template": "page-templates/flexible.php",
+            "menu_order": 5
+        },
+        {
+            "title": "Contact",
+            "template": "page-templates/flexible.php",
+            "menu_order": 6
+        },
+        {
+            "title": "Privacy Policy",
+            "menu_order": 7
+        },
+        {
+            "title": "Terms of Use",
+            "menu_order": 8,
+            "content": "These terms govern your use of this website. By using the site you agree to them.\n\nThe content on this site is provided for general information only and is not professional advice. Engagements are governed by a separate written agreement.\n\nThis is a demonstration site. The company, people and clients named here are fictional."
+        }
+    ],
+    "fields": {
+        "options": {
+            "locations": "New York\nChicago",
+            "contact_email": ""
+        },
+        "page:home": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "style": "large",
+                    "heading": "Clear Thinking<br>for <em>Complex</em> Decisions",
+                    "image": "@media:columns"
+                },
+                {
+                    "acf_fc_layout": "feature_list",
+                    "background": "ink",
+                    "intro": "<em>Halvard Advisory</em> is an independent consulting firm. We help organisations, their advisers and their boards understand difficult financial questions and act on them with confidence.",
+                    "items": [
+                        {
+                            "title": "Practitioners, Not Theorists",
+                            "text": "Our consultants have spent their careers inside the institutions they now advise. They have made the decisions, managed the risks and answered to the regulators, so they know how things work in practice as well as on paper."
+                        },
+                        {
+                            "title": "Understand First, Then Advise",
+                            "text": "Every engagement starts with the facts. We take the time to learn the business, the people and the history before we form a view, and we explain our reasoning clearly at every step."
+                        },
+                        {
+                            "title": "The Right Person for Each Matter",
+                            "text": "No one is an expert in everything. Our principals scope each request, define the questions that matter and match it with the consultant whose experience fits best, drawing on a wider network when specialist knowledge is needed."
+                        },
+                        {
+                            "title": "Independent and Objective",
+                            "text": "Our value depends on our credibility. We follow the evidence and reach conclusions that hold up to scrutiny. We never start with an answer and work backwards."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "link_tiles",
+                    "heading": "Explore Halvard",
+                    "tiles": [
+                        {
+                            "title": "Our Services",
+                            "text": "Advisory, review and expert support across the full range of financial services.",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:services",
+                                "target": ""
+                            },
+                            "image": "@media:bridge-cables"
+                        },
+                        {
+                            "title": "Our Team",
+                            "text": "Meet the principals and senior consultants behind our work.",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:our-team",
+                                "target": ""
+                            },
+                            "image": "@media:city-street"
+                        },
+                        {
+                            "title": "Case Studies",
+                            "text": "See how we have helped clients resolve complex matters.",
+                            "link": {
+                                "title": "Learn More",
+                                "url": "@url:page:case-studies",
+                                "target": ""
+                            },
+                            "image": "@media:grand-facade"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "client_marquee",
+                    "heading": "Trusted By",
+                    "text": "A selection of the organisations that have worked with <em>Halvard</em> consultants.",
+                    "names": [
+                        {
+                            "name": "Northgate Capital"
+                        },
+                        {
+                            "name": "Alder & Finch LLP"
+                        },
+                        {
+                            "name": "Summit Ridge Bank"
+                        },
+                        {
+                            "name": "Larkspur Group"
+                        },
+                        {
+                            "name": "Ironwood Partners"
+                        },
+                        {
+                            "name": "Bayline Credit Union"
+                        }
+                    ],
+                    "link": {
+                        "title": "View Clients",
+                        "url": "@url:page:clients",
+                        "target": ""
+                    }
+                },
+                {
+                    "acf_fc_layout": "cta_columns",
+                    "items": [
+                        {
+                            "heading": "Talk to a Principal About Your Matter",
+                            "link": {
+                                "title": "Contact Us",
+                                "url": "@url:page:contact",
+                                "target": ""
+                            }
+                        },
+                        {
+                            "heading": "Interested in Joining Our Network?",
+                            "link": {
+                                "title": "Careers",
+                                "url": "@url:page:careers",
+                                "target": ""
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "page:clients": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "style": "split",
+                    "heading": "Our Clients",
+                    "link": {
+                        "title": "Get in Touch",
+                        "url": "@url:page:contact",
+                        "target": ""
+                    },
+                    "image": "@media:skyline-dusk"
+                },
+                {
+                    "acf_fc_layout": "lead_text",
+                    "text": "We work with law firms, financial institutions, public bodies and consultancies. Here is a representative selection. All names on this demonstration site are fictional."
+                },
+                {
+                    "acf_fc_layout": "client_groups",
+                    "groups": [
+                        {
+                            "heading": "Law Firms",
+                            "names": "Alder & Finch LLP\nMarlow Kent Partners\nHarrow, Quinn & Bell\nCaldwell Avery LLP\nStone & Whitaker\nPembrook Legal\nAshdown Reeve LLP\nGarner Hollis & Co.\nBrightwater Law Group\nRowan Sterling LLP\nLangley Oakes\nTreadwell Marsh LLP"
+                        },
+                        {
+                            "heading": "Financial Institutions",
+                            "names": "Summit Ridge Bank\nBayline Credit Union\nNorthgate Capital\nCrescent Trust Company\nEastvale Savings"
+                        },
+                        {
+                            "heading": "Public and Consulting Clients",
+                            "names": "Larkspur Group\nIronwood Partners\nMeridian Economics\nCivic Finance Authority"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "cta_columns",
+                    "items": [
+                        {
+                            "heading": "Talk to a Principal About Your Matter",
+                            "link": {
+                                "title": "Contact Us",
+                                "url": "@url:page:contact",
+                                "target": ""
+                            }
+                        },
+                        {
+                            "heading": "Interested in Joining Our Network?",
+                            "link": {
+                                "title": "Careers",
+                                "url": "@url:page:careers",
+                                "target": ""
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "page:services": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "style": "banner",
+                    "heading": "Our Services",
+                    "image": "@media:bridge-cables"
+                },
+                {
+                    "acf_fc_layout": "accordion_split",
+                    "heading": "Our consultants work across a broad range of financial disciplines.",
+                    "text": "These are the areas where we most often provide advisory, review and expert services. If yours isn’t listed, ask us: our network is wider than this list.",
+                    "link": {
+                        "title": "Start a Conversation",
+                        "url": "@url:page:contact",
+                        "target": ""
+                    },
+                    "image": "@media:open-office",
+                    "items": [
+                        {
+                            "title": "Lending & Credit",
+                            "content": "<ul><li>Commercial and real estate lending</li><li>Credit analysis and underwriting standards</li><li>Loan structuring and documentation</li><li>Problem loans and workouts</li><li>Portfolio reviews</li></ul>"
+                        },
+                        {
+                            "title": "Operations & Payments",
+                            "content": "<ul><li>Deposit and branch operations</li><li>Payment systems and wire transfers</li><li>Account controls and reconciliations</li><li>Vendor and outsourcing oversight</li></ul>"
+                        },
+                        {
+                            "title": "Risk & Regulation",
+                            "content": "<ul><li>Enterprise and credit risk frameworks</li><li>Regulatory examinations and remediation</li><li>Policy and procedure reviews</li><li>Internal controls testing</li></ul>"
+                        },
+                        {
+                            "title": "Governance & Leadership",
+                            "content": "<ul><li>Board and committee effectiveness</li><li>Management decision reviews</li><li>Strategic planning support</li><li>Succession and organisation design</li></ul>"
+                        },
+                        {
+                            "title": "Fraud & Financial Crime",
+                            "content": "<ul><li>Fraud investigations</li><li>Anti-money-laundering programmes</li><li>Know-your-customer standards</li><li>Sanctions screening</li></ul>"
+                        },
+                        {
+                            "title": "Investment & Fiduciary Services",
+                            "content": "<ul><li>Investment process due diligence</li><li>Fiduciary duty and suitability</li><li>Trust administration</li><li>Performance and fee reviews</li></ul>"
+                        },
+                        {
+                            "title": "International Finance",
+                            "content": "<ul><li>Cross-border lending and trade finance</li><li>Correspondent banking</li><li>Foreign exchange operations</li><li>Multi-jurisdiction compliance</li></ul>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "cta_banner",
+                    "heading": "Need Something More Specialised?",
+                    "text": "Financial questions are rarely simple. Beyond the areas above, <em>Halvard</em> works with a network of senior specialists who can be brought in for a single question or a full engagement.",
+                    "link": {
+                        "title": "Talk to a Principal",
+                        "url": "@url:page:contact",
+                        "target": ""
+                    }
+                }
+            ]
+        },
+        "page:our-team": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "style": "split",
+                    "heading": "Our Team",
+                    "link": {
+                        "title": "Get in Touch",
+                        "url": "@url:page:contact",
+                        "target": ""
+                    },
+                    "image": "@media:city-street"
+                },
+                {
+                    "acf_fc_layout": "two_column_text",
+                    "lead": "Halvard brings together experienced professionals whose careers span lending, risk, operations, regulation, governance and investment management.",
+                    "text": "<p>Our team includes former senior executives, regulators, auditors and counsel. Between them they have led business lines, chaired credit committees, run examinations and sat on boards.</p><p>We don’t hand clients a list of names. We take the time to understand each matter and match it with the person whose experience fits it best, then support them through analysis, reporting and, where needed, testimony.</p>"
+                },
+                {
+                    "acf_fc_layout": "people",
+                    "anchor": "principals",
+                    "heading": "Our Principals",
+                    "text": "<p>The principals of <em>Halvard Advisory</em> have held senior roles across commercial banking, risk management and operations. They lead every engagement personally and remain the client’s main point of contact from first call to final report.</p>",
+                    "people": [
+                        {
+                            "name": "Alex Morgan",
+                            "photo": "@media:portrait-a"
+                        },
+                        {
+                            "name": "Jordan Ellis",
+                            "photo": "@media:portrait-b"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "feature_list",
+                    "background": "white",
+                    "anchor": "senior-consultants",
+                    "heading": "Our Senior Consultants",
+                    "intro": "Alongside our principals, <em>Halvard</em> works with a network of senior consultants who bring deep knowledge of specialist areas.",
+                    "items": [
+                        {
+                            "title": "Former Regulator",
+                            "text": "A former senior supervisor with experience leading examinations of large institutions. Advises on regulatory expectations, remediation plans and risk governance."
+                        },
+                        {
+                            "title": "Investment Adviser",
+                            "text": "An adviser to endowments, foundations and pension plans with expertise in portfolio construction, manager selection and alternative investments."
+                        },
+                        {
+                            "title": "Operations Specialist",
+                            "text": "A former head of operations with decades of experience in payments, deposit operations and the controls that keep them safe."
+                        },
+                        {
+                            "title": "Credit Risk Specialist",
+                            "text": "A former chief credit officer who has built underwriting standards, led portfolio reviews and guided institutions through difficult credit cycles."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "cta_columns",
+                    "items": [
+                        {
+                            "heading": "Talk to a Principal About Your Matter",
+                            "link": {
+                                "title": "Contact Us",
+                                "url": "@url:page:contact",
+                                "target": ""
+                            }
+                        },
+                        {
+                            "heading": "Interested in Joining Our Network?",
+                            "link": {
+                                "title": "Careers",
+                                "url": "@url:page:careers",
+                                "target": ""
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "page:case-studies": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "style": "split",
+                    "heading": "Case Studies",
+                    "link": {
+                        "title": "Get in Touch",
+                        "url": "@url:page:contact",
+                        "target": ""
+                    },
+                    "image": "@media:grand-facade"
+                },
+                {
+                    "acf_fc_layout": "text_image",
+                    "text": "<em>Halvard</em> consultants have advised on hundreds of matters. These anonymised examples show the kinds of questions we help answer.",
+                    "image": "@media:desk"
+                },
+                {
+                    "acf_fc_layout": "accordion_list",
+                    "items": [
+                        {
+                            "title": "Board Oversight Review",
+                            "subtitle": "Did the board act on early warnings?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Construction Loan Dispute",
+                            "subtitle": "Was the lender’s decision reasonable?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Tax Loss Assessment",
+                            "subtitle": "Was the loss calculated correctly?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Participation Agreement",
+                            "subtitle": "Who was responsible for what?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Overdraft Practices",
+                            "subtitle": "Were account controls adequate?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Customer Due Diligence",
+                            "subtitle": "Were onboarding standards followed?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Securitisation Review",
+                            "subtitle": "Were there defects in the process?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Cross-Border Financing",
+                            "subtitle": "Were the terms commercially reasonable?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Escrow Account Handling",
+                            "subtitle": "Were funds managed properly?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Payment Fraud",
+                            "subtitle": "Did security procedures meet industry standards?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Investment Due Diligence",
+                            "subtitle": "Was the selection process sound?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        },
+                        {
+                            "title": "Account Freeze and Setoff",
+                            "subtitle": "Did the institution act properly?",
+                            "content": "<p>A client asked us to review the facts behind this matter and give an independent view. Our consultant examined the records, interviewed the people involved and compared what happened with accepted industry practice.</p><p>We set out our findings in a clear written report and walked the client through the conclusions, giving them a firm basis for their next decision.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "cta_columns",
+                    "items": [
+                        {
+                            "heading": "Talk to a Principal About Your Matter",
+                            "link": {
+                                "title": "Contact Us",
+                                "url": "@url:page:contact",
+                                "target": ""
+                            }
+                        },
+                        {
+                            "heading": "Interested in Joining Our Network?",
+                            "link": {
+                                "title": "Careers",
+                                "url": "@url:page:careers",
+                                "target": ""
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "page:careers": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "style": "split",
+                    "heading": "Careers",
+                    "link": {
+                        "title": "Get in Touch",
+                        "url": "@url:page:contact",
+                        "target": ""
+                    },
+                    "image": "@media:glass-office"
+                },
+                {
+                    "acf_fc_layout": "jump_sections",
+                    "sections": [
+                        {
+                            "title": "Join Our Network",
+                            "content": "<p>Experienced financial professionals build up decades of judgment that is hard to find anywhere else. When they step back from executive roles, that knowledge is often left unused.</p><p>Halvard gives you a way to keep applying it. We connect senior practitioners with clients who need exactly the experience they have, on a schedule that suits them.</p><p><strong>If you are thinking about what comes next in your career, we would like to hear from you.</strong></p>"
+                        },
+                        {
+                            "title": "Why Halvard?",
+                            "content": "<p>You choose the work you take on. We handle the client relationship, scheduling and administration, so you can focus on the questions themselves.</p><p>Every engagement is different, and many of our consultants say it is the most interesting work of their careers.</p>"
+                        },
+                        {
+                            "title": "Who We Are Looking For",
+                            "content": "<ul><li>Senior leaders from lending, risk, operations or compliance</li><li>Former regulators, examiners and auditors</li><li>Investment and fiduciary specialists</li><li>People who explain complex ideas clearly</li></ul>"
+                        },
+                        {
+                            "title": "What We Value",
+                            "content": "<p>Independence, rigour and plain speaking. We expect our consultants to follow the evidence, show their reasoning and say what they think, even when it is not what a client hoped to hear.</p>"
+                        },
+                        {
+                            "title": "How It Works",
+                            "content": "<p>After an initial conversation, we learn about your background and the kinds of matters you would enjoy. When a suitable engagement comes in, we introduce you to the client and support you throughout.</p><p>There is no minimum commitment and no fee to join.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "cta_banner",
+                    "heading": "Our Goal Is Simple",
+                    "text": "To help experienced professionals keep making a meaningful contribution, with work that is challenging, flexible and rewarding.",
+                    "link": {
+                        "title": "Talk to Us About Joining",
+                        "url": "@url:page:contact",
+                        "target": ""
+                    }
+                }
+            ]
+        },
+        "page:contact": {
+            "sections": [
+                {
+                    "acf_fc_layout": "page_hero",
+                    "style": "banner",
+                    "heading": "Contact Us",
+                    "image": "@media:skyline-wide"
+                },
+                {
+                    "acf_fc_layout": "contact_form",
+                    "heading": "Send Us a Message",
+                    "text": "Tell us a little about your matter and one of our principals will be in touch within one working day."
+                }
+            ]
+        }
+    },
+    "menus": [
+        {
+            "name": "Primary",
+            "location": "primary",
+            "items": [
+                {
+                    "page": "services"
+                },
+                {
+                    "page": "our-team"
+                },
+                {
+                    "page": "case-studies"
+                },
+                {
+                    "page": "clients"
+                },
+                {
+                    "page": "careers"
+                },
+                {
+                    "page": "contact"
+                }
+            ]
+        },
+        {
+            "name": "Footer",
+            "location": "footer",
+            "items": [
+                {
+                    "page": "services"
+                },
+                {
+                    "page": "our-team"
+                },
+                {
+                    "page": "case-studies"
+                }
+            ]
+        },
+        {
+            "name": "Footer, more",
+            "location": "footer_secondary",
+            "items": [
+                {
+                    "page": "clients"
+                },
+                {
+                    "page": "careers"
+                },
+                {
+                    "page": "contact"
+                }
+            ]
+        },
+        {
+            "name": "Legal",
+            "location": "legal",
+            "items": [
+                {
+                    "page": "privacy-policy"
+                },
+                {
+                    "page": "terms-of-use"
+                }
+            ]
+        }
+    ]
+}

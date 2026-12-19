@@ -1,0 +1,925 @@
+{
+    "key": "group_sdbx_page_sections",
+    "title": "Page Sections",
+    "fields": [
+        {
+            "key": "field_sdbx_sections",
+            "label": "Sections",
+            "name": "sections",
+            "type": "flexible_content",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layouts": {
+                "layout_sdbx_page_hero": {
+                    "key": "layout_sdbx_page_hero",
+                    "name": "page_hero",
+                    "label": "Page hero",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_page_hero_style",
+                            "label": "Style",
+                            "name": "style",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "choices": {
+                                "large": "Large photo (home)",
+                                "banner": "Photo banner",
+                                "split": "Ink panel and photo"
+                            },
+                            "default_value": "split",
+                            "return_format": "value",
+                            "ui": 0,
+                            "allow_null": 0
+                        },
+                        {
+                            "key": "field_sdbx_page_hero_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "Leave empty to use the page title. Wrap words in <em>\u2026</em> for italics.",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_page_hero_link",
+                            "label": "Link",
+                            "name": "link",
+                            "type": "link",
+                            "instructions": "Shown under the heading (Large and Ink panel styles).",
+                            "required": 0,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_sdbx_page_hero_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "instructions": "Landscape photo, at least 1800px wide.",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_sdbx_page_hero_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_feature_list": {
+                    "key": "layout_sdbx_feature_list",
+                    "name": "feature_list",
+                    "label": "Feature list",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_feature_list_background",
+                            "label": "Background",
+                            "name": "background",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "choices": {
+                                "ink": "Ink",
+                                "white": "White"
+                            },
+                            "default_value": "ink",
+                            "return_format": "value",
+                            "ui": 0,
+                            "allow_null": 0
+                        },
+                        {
+                            "key": "field_sdbx_feature_list_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_feature_list_intro",
+                            "label": "Intro",
+                            "name": "intro",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "rows": 3,
+                            "new_lines": ""
+                        },
+                        {
+                            "key": "field_sdbx_feature_list_items",
+                            "label": "Items",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_feature_list_items_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_feature_list_items_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "rows": 4,
+                                    "new_lines": ""
+                                }
+                            ],
+                            "layout": "block",
+                            "button_label": "Add item",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_feature_list_items_title"
+                        },
+                        {
+                            "key": "field_sdbx_feature_list_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_link_tiles": {
+                    "key": "layout_sdbx_link_tiles",
+                    "name": "link_tiles",
+                    "label": "Link tiles",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_link_tiles_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_link_tiles_tiles",
+                            "label": "Tiles",
+                            "name": "tiles",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_link_tiles_tiles_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_link_tiles_tiles_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "instructions": "Shown on hover and focus (always on touch screens).",
+                                    "required": 0,
+                                    "rows": 2,
+                                    "new_lines": ""
+                                },
+                                {
+                                    "key": "field_sdbx_link_tiles_tiles_link",
+                                    "label": "Link",
+                                    "name": "link",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "return_format": "array"
+                                },
+                                {
+                                    "key": "field_sdbx_link_tiles_tiles_image",
+                                    "label": "Image",
+                                    "name": "image",
+                                    "type": "image",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all"
+                                },
+                                {
+                                    "key": "field_sdbx_link_tiles_tiles_hover_image",
+                                    "label": "Hover image",
+                                    "name": "hover_image",
+                                    "type": "image",
+                                    "instructions": "Optional: replaces the image on hover.",
+                                    "required": 0,
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all"
+                                }
+                            ],
+                            "layout": "block",
+                            "button_label": "Add tile",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_link_tiles_tiles_title"
+                        },
+                        {
+                            "key": "field_sdbx_link_tiles_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_client_marquee": {
+                    "key": "layout_sdbx_client_marquee",
+                    "name": "client_marquee",
+                    "label": "Client names (scrolling)",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_client_marquee_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_client_marquee_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "text",
+                            "instructions": "Wrap words in <em>\u2026</em> for italics.",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_client_marquee_names",
+                            "label": "Names",
+                            "name": "names",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_client_marquee_names_name",
+                                    "label": "Name",
+                                    "name": "name",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                }
+                            ],
+                            "layout": "table",
+                            "button_label": "Add name",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_client_marquee_names_name"
+                        },
+                        {
+                            "key": "field_sdbx_client_marquee_link",
+                            "label": "Link",
+                            "name": "link",
+                            "type": "link",
+                            "instructions": "",
+                            "required": 0,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_sdbx_client_marquee_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_cta_columns": {
+                    "key": "layout_sdbx_cta_columns",
+                    "name": "cta_columns",
+                    "label": "Call to action: columns",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_cta_columns_items",
+                            "label": "Items",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_cta_columns_items_heading",
+                                    "label": "Heading",
+                                    "name": "heading",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_cta_columns_items_link",
+                                    "label": "Link",
+                                    "name": "link",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "return_format": "array"
+                                }
+                            ],
+                            "layout": "table",
+                            "button_label": "Add column",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_cta_columns_items_heading"
+                        },
+                        {
+                            "key": "field_sdbx_cta_columns_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_cta_banner": {
+                    "key": "layout_sdbx_cta_banner",
+                    "name": "cta_banner",
+                    "label": "Call to action: banner",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_cta_banner_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1
+                        },
+                        {
+                            "key": "field_sdbx_cta_banner_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "textarea",
+                            "instructions": "Wrap words in <em>\u2026</em> for italics.",
+                            "required": 0,
+                            "rows": 3,
+                            "new_lines": ""
+                        },
+                        {
+                            "key": "field_sdbx_cta_banner_link",
+                            "label": "Link",
+                            "name": "link",
+                            "type": "link",
+                            "instructions": "",
+                            "required": 0,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_sdbx_cta_banner_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_accordion_split": {
+                    "key": "layout_sdbx_accordion_split",
+                    "name": "accordion_split",
+                    "label": "Text and accordion",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_accordion_split_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_accordion_split_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "rows": 3,
+                            "new_lines": ""
+                        },
+                        {
+                            "key": "field_sdbx_accordion_split_link",
+                            "label": "Link",
+                            "name": "link",
+                            "type": "link",
+                            "instructions": "",
+                            "required": 0,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_sdbx_accordion_split_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_sdbx_accordion_split_items",
+                            "label": "Accordion items",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_accordion_split_items_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_accordion_split_items_content",
+                                    "label": "Content",
+                                    "name": "content",
+                                    "type": "wysiwyg",
+                                    "instructions": "Use a bulleted list for copper square bullets. Items without content show as a plain title.",
+                                    "required": 0,
+                                    "tabs": "all",
+                                    "toolbar": "basic",
+                                    "media_upload": 0,
+                                    "delay": 1
+                                }
+                            ],
+                            "layout": "block",
+                            "button_label": "Add item",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_accordion_split_items_title"
+                        },
+                        {
+                            "key": "field_sdbx_accordion_split_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_two_column_text": {
+                    "key": "layout_sdbx_two_column_text",
+                    "name": "two_column_text",
+                    "label": "Two-column text",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_two_column_text_lead",
+                            "label": "Lead",
+                            "name": "lead",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "rows": 4,
+                            "new_lines": ""
+                        },
+                        {
+                            "key": "field_sdbx_two_column_text_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 1
+                        },
+                        {
+                            "key": "field_sdbx_two_column_text_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_people": {
+                    "key": "layout_sdbx_people",
+                    "name": "people",
+                    "label": "People",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_people_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_people_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "wysiwyg",
+                            "instructions": "",
+                            "required": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "delay": 1
+                        },
+                        {
+                            "key": "field_sdbx_people_people",
+                            "label": "People",
+                            "name": "people",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_people_people_name",
+                                    "label": "Name",
+                                    "name": "name",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_people_people_photo",
+                                    "label": "Photo",
+                                    "name": "photo",
+                                    "type": "image",
+                                    "instructions": "Portrait, about 3:4.",
+                                    "required": 1,
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all"
+                                },
+                                {
+                                    "key": "field_sdbx_people_people_link",
+                                    "label": "Bio link",
+                                    "name": "link",
+                                    "type": "link",
+                                    "instructions": "Optional: adds \"Read Bio\".",
+                                    "required": 0,
+                                    "return_format": "array"
+                                }
+                            ],
+                            "layout": "block",
+                            "button_label": "Add person",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_people_people_name"
+                        },
+                        {
+                            "key": "field_sdbx_people_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_text_image": {
+                    "key": "layout_sdbx_text_image",
+                    "name": "text_image",
+                    "label": "Text box and image",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_text_image_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "textarea",
+                            "instructions": "Wrap words in <em>\u2026</em> for italics.",
+                            "required": 0,
+                            "rows": 4,
+                            "new_lines": ""
+                        },
+                        {
+                            "key": "field_sdbx_text_image_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all"
+                        },
+                        {
+                            "key": "field_sdbx_text_image_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_accordion_list": {
+                    "key": "layout_sdbx_accordion_list",
+                    "name": "accordion_list",
+                    "label": "Accordion list",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_accordion_list_items",
+                            "label": "Items",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_accordion_list_items_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_accordion_list_items_subtitle",
+                                    "label": "Subtitle",
+                                    "name": "subtitle",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0
+                                },
+                                {
+                                    "key": "field_sdbx_accordion_list_items_content",
+                                    "label": "Content",
+                                    "name": "content",
+                                    "type": "wysiwyg",
+                                    "instructions": "Items without content show without a toggle.",
+                                    "required": 0,
+                                    "tabs": "all",
+                                    "toolbar": "basic",
+                                    "media_upload": 0,
+                                    "delay": 1
+                                }
+                            ],
+                            "layout": "block",
+                            "button_label": "Add item",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_accordion_list_items_title"
+                        },
+                        {
+                            "key": "field_sdbx_accordion_list_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_lead_text": {
+                    "key": "layout_sdbx_lead_text",
+                    "name": "lead_text",
+                    "label": "Lead text",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_lead_text_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "textarea",
+                            "instructions": "Wrap words in <em>\u2026</em> for italics.",
+                            "required": 0,
+                            "rows": 4,
+                            "new_lines": ""
+                        },
+                        {
+                            "key": "field_sdbx_lead_text_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_client_groups": {
+                    "key": "layout_sdbx_client_groups",
+                    "name": "client_groups",
+                    "label": "Client groups",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_client_groups_groups",
+                            "label": "Groups",
+                            "name": "groups",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_client_groups_groups_heading",
+                                    "label": "Heading",
+                                    "name": "heading",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_client_groups_groups_names",
+                                    "label": "Names",
+                                    "name": "names",
+                                    "type": "textarea",
+                                    "instructions": "One name per line.",
+                                    "required": 0,
+                                    "rows": 10,
+                                    "new_lines": ""
+                                }
+                            ],
+                            "layout": "block",
+                            "button_label": "Add group",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_client_groups_groups_heading"
+                        },
+                        {
+                            "key": "field_sdbx_client_groups_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_jump_sections": {
+                    "key": "layout_sdbx_jump_sections",
+                    "name": "jump_sections",
+                    "label": "Sections with jump menu",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_jump_sections_sections",
+                            "label": "Sections",
+                            "name": "sections",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_sdbx_jump_sections_sections_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_sdbx_jump_sections_sections_content",
+                                    "label": "Content",
+                                    "name": "content",
+                                    "type": "wysiwyg",
+                                    "instructions": "Sections without content are not shown.",
+                                    "required": 0,
+                                    "tabs": "all",
+                                    "toolbar": "full",
+                                    "media_upload": 0,
+                                    "delay": 1
+                                }
+                            ],
+                            "layout": "block",
+                            "button_label": "Add section",
+                            "min": 0,
+                            "max": 0,
+                            "collapsed": "field_sdbx_jump_sections_sections_title"
+                        },
+                        {
+                            "key": "field_sdbx_jump_sections_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_sdbx_contact_form": {
+                    "key": "layout_sdbx_contact_form",
+                    "name": "contact_form",
+                    "label": "Contact form",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sdbx_contact_form_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0
+                        },
+                        {
+                            "key": "field_sdbx_contact_form_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 0,
+                            "rows": 3,
+                            "new_lines": ""
+                        },
+                        {
+                            "key": "field_sdbx_contact_form_anchor",
+                            "label": "Anchor",
+                            "name": "anchor",
+                            "type": "text",
+                            "instructions": "Optional ID for links to this section, e.g. \"principals\".",
+                            "required": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            },
+            "button_label": "Add section",
+            "min": "",
+            "max": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/flexible.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [
+        "the_content"
+    ],
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1797631398
+}

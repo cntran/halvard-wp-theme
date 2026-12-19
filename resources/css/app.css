@@ -1,0 +1,290 @@
+/*
+ * Tailwind entry point. Compiled to assets/dist/css/app.css by
+ * `npm run dev` / `npm run build` (scripts/build.mjs).
+ *
+ * Prefer utility classes in templates. Use @layer components only for
+ * patterns that repeat across many templates or that style HTML you don't
+ * control (WYSIWYG output, wp_nav_menu markup).
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Manrope variable font (SIL Open Font License, assets/fonts/OFL.txt),
+ * Latin subset. Preloaded in inc/assets.php.
+ */
+@font-face {
+    font-family: 'Manrope';
+    src: url('../../fonts/manrope-latin-var.woff2') format('woff2');
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@layer base {
+    html {
+        @apply scroll-smooth;
+    }
+
+    body {
+        @apply bg-white font-sans text-body text-ink antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        @apply text-balance;
+    }
+
+    em,
+    i {
+        @apply italic;
+    }
+
+    :focus-visible {
+        @apply outline outline-2 outline-offset-4 outline-copper;
+    }
+
+    /* Anchored sections clear the overlay header's height when jumped to. */
+    [id] {
+        scroll-margin-top: 2rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            @apply scroll-auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
+}
+
+@layer components {
+    .container-site {
+        @apply mx-auto w-full px-gutter;
+        max-width: calc(theme('maxWidth.site') + 2 * theme('spacing.gutter'));
+    }
+
+    /* Bold label followed by the copper arrow ("Inquire Now →"). */
+    .link-arrow {
+        @apply inline-flex min-h-6 items-center gap-4 text-label font-bold underline-offset-[6px] hover:underline focus-visible:underline;
+    }
+    .link-arrow__icon {
+        @apply h-[0.9em] w-auto shrink-0 text-copper transition-transform;
+    }
+    .link-arrow:hover .link-arrow__icon,
+    .link-arrow:focus-visible .link-arrow__icon {
+        @apply translate-x-1;
+    }
+
+    /* 2px copper rule used between rows. */
+    .rule {
+        @apply border-t-2 border-copper;
+    }
+
+    /* Rich text from the editor or ACF WYSIWYG fields */
+    .wysiwyg {
+        @apply text-body;
+    }
+    .wysiwyg > * + * {
+        @apply mt-[1.5em];
+    }
+    .wysiwyg h2 {
+        @apply mt-[1.5em] text-h3 font-bold;
+    }
+    .wysiwyg h3 {
+        @apply mt-[1.5em] text-body font-bold;
+    }
+    .wysiwyg a {
+        @apply font-bold underline underline-offset-4 hover:no-underline;
+    }
+    .wysiwyg strong {
+        @apply font-bold;
+    }
+    .wysiwyg ul {
+        @apply space-y-2;
+    }
+    .wysiwyg ul > li {
+        @apply relative pl-[1.75em];
+    }
+    /* Copper square bullets (Figma: 12px squares). */
+    .wysiwyg ul > li::before {
+        @apply absolute left-0 top-[0.55em] block h-[0.5em] w-[0.5em] bg-copper content-[''];
+    }
+    .wysiwyg ol {
+        @apply list-decimal pl-6;
+    }
+    .wysiwyg blockquote {
+        @apply border-l-2 border-copper pl-6;
+    }
+    .wysiwyg img {
+        @apply h-auto max-w-full;
+    }
+
+    /* Primary navigation: template-parts/site/header.php + js/modules/nav.js */
+    .nav-toggle {
+        @apply relative -mr-2 h-11 w-11;
+    }
+    .nav-toggle__bar,
+    .nav-toggle__bar::before,
+    .nav-toggle__bar::after {
+        @apply absolute left-2 block h-1 w-[1.875rem] bg-current transition-transform content-[''];
+    }
+    .nav-toggle__bar {
+        @apply top-1/2 -translate-y-1/2;
+    }
+    .nav-toggle__bar::before {
+        @apply -top-[0.6875rem] left-0;
+    }
+    .nav-toggle__bar::after {
+        @apply left-0 top-[0.6875rem];
+    }
+    [aria-expanded='true'] .nav-toggle__bar {
+        @apply bg-transparent;
+    }
+    [aria-expanded='true'] .nav-toggle__bar::before {
+        @apply top-0 rotate-45;
+    }
+    [aria-expanded='true'] .nav-toggle__bar::after {
+        @apply top-0 -rotate-45;
+    }
+
+    .site-nav {
+        @apply absolute inset-x-0 top-full hidden bg-ink pb-8 shadow-lg xl:static xl:block xl:bg-transparent xl:p-0 xl:shadow-none;
+    }
+    .site-nav.is-open {
+        @apply block;
+    }
+    .site-nav__menu {
+        @apply container-site flex flex-col xl:mx-0 xl:w-auto xl:max-w-none xl:flex-row xl:gap-[min(3.5625rem,2.6vw)] xl:p-0;
+    }
+    .site-nav__menu a {
+        @apply block py-3 text-label font-bold hover:text-copper xl:whitespace-nowrap xl:py-1 xl:text-[min(1.5rem,1.3vw)];
+    }
+    .site-nav__menu .current-menu-item > a,
+    .site-nav__menu .current-menu-ancestor > a,
+    .site-nav__menu .current_page_item > a {
+        @apply text-copper;
+    }
+    .site-nav__menu > .menu-item-has-children {
+        @apply relative flex flex-wrap items-center justify-between xl:gap-1;
+    }
+    /* Disclosure button added by inc/navigation.php. */
+    .submenu-toggle {
+        @apply inline-flex h-11 w-11 items-center justify-center xl:h-6 xl:w-6;
+    }
+    .submenu-toggle svg {
+        @apply h-2.5 w-auto transition-transform;
+    }
+    .submenu-toggle[aria-expanded='true'] svg {
+        @apply rotate-180;
+    }
+    .site-nav__menu .sub-menu {
+        @apply hidden w-full pl-4 xl:absolute xl:left-0 xl:top-full xl:w-auto xl:min-w-[14rem] xl:bg-ink xl:p-4 xl:shadow-lg;
+    }
+    .site-nav__menu .sub-menu.is-open {
+        @apply block;
+    }
+
+    /* Footer menus */
+    .footer-menu a {
+        @apply inline-block py-1 hover:underline hover:underline-offset-4 md:py-2;
+    }
+    .footer-menu .current-menu-item > a,
+    .footer-menu .current_page_item > a {
+        @apply text-copper-dark;
+    }
+
+    /* Accordion (js/modules/accordion.js). Panels stay in the HTML and use
+       hidden="until-found", so find-in-page and search engines see them. */
+    .accordion__trigger {
+        @apply flex w-full items-start justify-between gap-6 text-left;
+    }
+    .accordion__icon {
+        @apply relative mt-[0.35em] block h-[1.625rem] w-[1.625rem] shrink-0;
+    }
+    .accordion__icon::before,
+    .accordion__icon::after {
+        @apply absolute bg-ink content-[''];
+    }
+    .accordion__icon::before {
+        @apply left-0 top-1/2 h-[3px] w-full -translate-y-1/2;
+    }
+    .accordion__icon::after {
+        @apply left-1/2 top-0 h-full w-[3px] -translate-x-1/2 transition-transform;
+    }
+    [aria-expanded='true'] > .accordion__icon::after {
+        @apply scale-y-0;
+    }
+
+    /* Form fields: underlined (contact form). */
+    .field__label {
+        @apply block text-small;
+    }
+    .field__input {
+        @apply mt-1 block w-full border-0 border-b-2 border-ink bg-transparent px-0 py-2 text-body text-ink focus:border-ink focus:outline-none focus:ring-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper;
+    }
+    .field__error {
+        @apply mt-1 text-small font-bold;
+    }
+
+    /* Client names marquee (js/modules/marquee.js) */
+    .marquee {
+        @apply relative overflow-hidden;
+        mask-image: linear-gradient(to right, transparent, theme('colors.black') 30%, theme('colors.black') 70%, transparent);
+    }
+    .marquee__track {
+        @apply flex w-max;
+    }
+    .marquee.is-running .marquee__track {
+        animation: marquee var(--marquee-duration, 40s) linear infinite;
+    }
+    .marquee.is-paused .marquee__track {
+        animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .marquee {
+            mask-image: none;
+        }
+        .marquee__track {
+            @apply w-auto flex-wrap justify-center;
+        }
+        .marquee [aria-hidden='true'] {
+            @apply hidden;
+        }
+    }
+
+    /* Reveal on scroll: add .reveal to any element (js/modules/reveal.js) */
+    .js .reveal {
+        @apply translate-y-6 opacity-0 transition duration-700 ease-out;
+    }
+    .js .reveal.is-visible {
+        @apply translate-y-0 opacity-100;
+    }
+
+    /* Pagination: sdbx_pagination() */
+    .sdbx-pagination .nav-links {
+        @apply mt-12 flex flex-wrap items-center gap-2;
+    }
+    .sdbx-pagination .page-numbers {
+        @apply px-3 py-2 hover:underline;
+    }
+    .sdbx-pagination .page-numbers.current {
+        @apply bg-ink text-white;
+    }
+}
+
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
