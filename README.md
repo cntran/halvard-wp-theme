@@ -12,11 +12,12 @@ invented; the photos are CC0 and the portraits are generated placeholders.
 
 ## What it shows
 
-- **Figma to WordPress, built by an AI agent.** The original site was built from
-  Figma frames by a Claude Code agent following the process in
-  [`docs/build/`](docs/build/README.md) and the skills in `.claude/`, starting
-  from a project brief and a site outline. This repo is a rebrand of that build
-  with new colours, type, logo and copy.
+- **My Figma-to-WordPress build pipeline.** I designed a build process for AI
+  coding agents ([`docs/build/`](docs/build/README.md) and the skills in
+  `.claude/`): from Figma frames, a project brief and a site outline it produces
+  a theme, and the lint, unit, layout and accessibility checks below must pass
+  before a build counts as done. The original site was built with it in Claude
+  Code; this repo is a rebrand of that build with new colours, type, logo and copy.
 - **ACF Pro flexible content.** Fifteen page sections, including a three-style
   page hero, feature lists, link tiles, a scrolling client marquee, accordions,
   people cards, client groups, sticky jump sections and a contact form. Field
@@ -33,7 +34,7 @@ invented; the photos are CC0 and the portraits are generated placeholders.
 - **Seeded content.** `seed/site.json` recreates every page, menu and image on
   an empty site.
 - **Quality checks.** PHPCS (WordPress standards), PHPUnit, ESLint, Node tests
-  and a Playwright page checker for overflow, headings, alt text and contrast.
+  and a headless Chrome page checker (`tools/browser/`, no dependencies) for overflow, headings, alt text and contrast.
 
 ## Run it locally
 
